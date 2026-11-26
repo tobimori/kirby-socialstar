@@ -1,3 +1,5 @@
+> This plugin is unmaintained.
+
 # SocialStar for Kirby
 
 **SocialStar** connects your Kirby site with third-party social media platforms. Posts from **Instagram** or **YouTube** are synced as read-only pages to your Kirby site.
